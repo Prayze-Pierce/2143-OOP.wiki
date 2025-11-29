@@ -8,5 +8,5 @@
 - [[File Handling, Collections, & Iterators]]
 - [[Testing, Debugging, & Multithreading]]
 - [[UML & Software Modeling]]
-- [[Other OOP Concepts]]
+
 
