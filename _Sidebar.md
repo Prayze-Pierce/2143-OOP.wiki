@@ -5,8 +5,8 @@
 - [[Access Control & Scope]]
 - [[OOP Design Patterns]]
 - [[Exception Handling & Memory Management]]
-- [[File Handling, Collections, & Iterators]]
-- [[Testing, Debugging, & Multithreading]]
+- [[File Handling, Collections, Iterators]]
+- [[Testing, Debugging, Multithreading]]
 - [[UML & Software Modeling]]
 
 
