@@ -1,0 +1,12 @@
+# OOP Wiki Index
+- Core OOP Concepts
+  - Classes and Objects
+  - Encapsulation
+  - Inheritance
+  - Polymorphism
+- Object Relationships
+- Access Control
+- Design Principles
+- Exception Handling
+- Collections & Iterators
+- UML Diagrams
